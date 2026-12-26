@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My GitHub App</title>
+  </head>
+  <body>
+    <main id="app">
+      <h1>Hello from GitHub Pages</h1>
+      <button id="btn" type="button">Clicks: 0</button>
+    </main>
+    <script>
+      let count = 0;
+      const btn = document.getElementById("btn");
+      btn.addEventListener("click", () => {
+        count += 1;
+        btn.textContent = `Clicks: ${count}`;
+      });
+    </script>
+  </body>
+</html>
